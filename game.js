@@ -12,7 +12,7 @@ var highScore = 0;
 
 //load high score in local storage
 var highScore = localStorage.getItem("highScore") || 0;
-$("#high-score").text("High Score: " + highScore);
+$("#high-score").text("Highest Score: " + highScore);
 
 //start game on key press
 $(document).keydown (function(){
